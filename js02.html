@@ -1,28 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        div { background-color: aqua; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title> 
+  <style>
+    div { border:1px solid blue;  }
+  </style>
 </head>
-<body>
-    <h2>Javascript 연습</h2>
-    <div></div>
-    <button id="btn1">Click</button>
-    <script>
-        
+<body>  
+  <h2>Javascript 연습</h2>
+  <div></div>
+  <button id="btn1">Click</button>  
+  <script>
+    let val;
+    console.log(val);   // undefined : 값을 넣은 적이 없다
+    let val2 = null;    // 값을 찾을 수 없다
+    console.log(val2);  
 
+    //  js object 자바스크립트 객체
+    // 객채 : type 과 이름이 다른 여러변수를 한개의 변수묶은 방법
+    let singer = {
+      num : 1,
+      name : "이문세",
+      title : "붉은 노을",
+      age : 60    
+    }
+    console.log(singer)
+    console.log(singer.name)
+    console.log(JSON.stringify(singer));
 
-        const btnEl = document.getElementById("btn1");
-        btn1El.onclick = function () {
-         //   alert('버튼 클릭')
-            const divEl = document.querySelector("div")
-            divEl.innerHTML = "<h2>Hello</h2>"
-            divEl.style = "border:10px dotted red";
-        }
-    </script>
+    const  btn1El  =  document.getElementById("btn1");
+    if( btn1El == null ) {
+      alert('element 가 없어요')      
+    } else {
+      btn1El.onclick =  function () {
+        //alert('버튼 클릭')
+        const divEl  =  document.querySelector("div")
+        divEl.innerHTML = "<h2>Hello</h2>"
+        divEl.style     = "border:10px dotted red";
+      }
+    }
+
+  </script>
 </body>
 </html>
