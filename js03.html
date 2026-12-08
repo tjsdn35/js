@@ -1,28 +1,29 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <h2>전구(bulb)</h2>
-    <img src="images/pic_bulboff.gif" alt="전구" id="g9" />
-    <div>전구를 클릭하세요</div>
-    <script>
-       let sw = "off";
-      const g9El = document.getElementById("g9");
-      if (g9El != null) {
-        g9El.onclick = function () {
-          if (sw == "off") {
-            g9El.src = "images/pic_bulbon.gif";
-            sw = "on";
-          } else {
-            g9El.src = "images/pic_bulboff.gif";
-            sw = "off";
-          }
-        };
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h2>전구(bulb)</h2>
+  <img src="images/pic_bulboff.gif" alt="전구"id="image1" />
+  <div>전구를 클릭하세요</div>
+  <script>
+    let sw = "off";
+    const  image1El = document.getElementById('image1')
+    if(image1El != null) {
+      image1El.onclick = function() {        
+        if(sw == "off" ) {          
+          image1El.src = "images/pic_bulbon.gif";
+          sw = "on";
+        } else {          
+          image1El.src = "images/pic_bulboff.gif";
+          sw = "off"
+        }
       }
-    </script>
-  </body>
+    }
+
+  </script>
+</body>
 </html>

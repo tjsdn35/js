@@ -1,43 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  
+  <script>
+    let  today  =  new Date();
+    console.log( today )
+    console.dir( today )
+    console.log( today.toString() )
+    console.log( today.toLocaleString() )
+    let  yyyy =  today.getFullYear();      // 서기 2026
+    let  MM   =  today.getMonth() + 1;     // 월 0~11 + 1
+    let  dd   =  today.getDate();          // 일 1~31 
+    let  hh   =  today.getHours();         // 00 ~ 23
+    let  mm   =  today.getMinutes();       // 00 ~ 59   
+    let  ss   =  today.getSeconds();       // 00 ~ 59   
+    let  ms   =  today.getMilliseconds();  // 1 / 1000
+    let  wd   =  today.getDay();           // 0(일) ~ 6(토)  
 
-    <script>
-        let today = new Date();
-        console.log(today)
-        console.dir(today)
-        console.log(today.toString() )
-        console.log(today.toLocaleString() )
-        let yyyy = today.getFullYear();             // 서기 2026
-        let MM   = today.getMonth() + 1;            // 월 0 ~ 11 + 1
-        let dd   = today.getDate();                 // 일 1 ~ 31
-        let hh   = today.getHours();                // 00 ~ 23
-        let mm   = today.getMinutes();              // 00 ~ 59
-        let ss   = today.getSeconds();              // 00 ~ 59
-        let ms   = today.getMilliseconds();         // 1 / 1000
-        let wd   = today.getDay();                  // 0(일) ~ 6(토)
+    //              0     1
+    let  weekday = ["일","월","화","수","목","금","토"]
+        
+    // `: backtic : template string
+    let  msg  =  `
+           ${yyyy} 년 ${MM} 월 ${dd} 일  ${ weekday[wd] }요일
+           ${hh}   시 ${mm} 분 ${ss} 초
+           `
+    //alert(msg)
 
-        let weekday = ["일","월","화","수","목","금","토"]
-
-        //  `: backtic : template string
-        let msg  = `
-            ${yyyy}년 ${MM}월 ${dd}일 ${weekday[wd]}요일
-            ${hh}시 ${mm}분 ${ss}초
-            `
-        //alert(msg)
-
-        // 화면이 그려지면 이벤트 연결한다
-        window.onload = function() {
-        const bodyEls = document.getElementsByTagName('body'); // 배열로 결과
-        bodyEls[0].innerHTML = '<h1>'+ msg + '</h1>'; 
-        }
-    </script>
-
+    // 화면이 그려지면 이벤트 연결한다
+    window.onload =  function( ) {
+      const  bodyEls = document.getElementsByTagName('body');  // 배열로 결과
+     // alert(bodyEls[0].innerHTML)
+      bodyEls[0].innerHTML += '<h1>' + msg + '</h1>';
+    }
+  </script>
 </head>
 <body>
-    
+  대 
+  
+  
+  
+  
+  
+  한 
+  
+  민 &nbsp;&nbsp;&nbsp;국  
+ 
 </body>
 </html>
