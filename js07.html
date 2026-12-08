@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="output"></div>
+    <script>
+      const outputEl = document.querySelector("#output");
+
+      // 함수의 인자가 함수 : callback 함수
+      // setInterval(함수, 시간(1/1000))
+      // 시간이 지나면 함수를 자동으로 호출한다
+      let id = setInterval(() => {
+        outputEl.innerHTML = new Date().toLocaleString();
+      }, 1000); // 1000 :1초
+
+      setTimeout(() => {
+        clearInterval(id);
+      }, 5000);
+    </script>
+  </body>
+</html>
