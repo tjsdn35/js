@@ -25,9 +25,11 @@
 		 }
 	 
 	     var form1 = document.getElementById('form1');
+		 var telEl = document.querySelector('#tel')
 		 form1.onsubmit = function(e) {
-			 var  regExp = /^\d{3}-\d{3,4}-\d{4}$/;
-		     if(regExp.match('010-1111-1111') == null )			 
+			// js 에서는 /^(시작) 정규식 $/(끝)
+			 var  regExp = /^\d{3}-\d{3,4}-\d{4}$/;	//d{3,4} 숫자 3자리 또는 4자리
+		     if(regExp.match(telEl.value) == null )			 
 				return false;
 			 /*
 			 //e.preventDefault();

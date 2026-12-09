@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    var  str1  =  "Window 는 나쁜 운영체제 입니다\nWindow는 어려워요"
+   // alert(str1)
+    var  str2  =  str1.replace('Window', 'Linux') 
+   // alert(str2)
+    var  str3  =  str1.replace(/Window/gim, 'Linux') 
+     // 패턴매칭 (/문자열/gim)
+     // g : 여러번,  i: 대소문자무시, m:여러줄
+   // alert(str3)
+
+    var  regExp = /^\d{3}-\d{3,4}-\d{4}$/;   // \d{3,4} 숫자 3자리 또는 4자리
+	  //alert( regExp.test('01O-1234-5677') )
+
+    var  regExp2 = /^\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])-[1-8]\d{6}$/ 
+
+    var  emailExp = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
+    alert( emailExp.test('thoon.heo@gmail.com' )
+
+  </script>
+</body>
+</html>
