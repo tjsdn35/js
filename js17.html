@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>Click</button>
+    <div></div>
+
+    <script>
+        const button = document.querySelector('button')
+        const divEl = document.querySelector('div')
+        button.onclick = function() {
+            divEl.innerHTML = '<h2>Hello</h2>'
+        }
+
+        const h2El = document.querySelector('div')
+        h2El.onclick = function() {
+            alert(h2El.innerHTML)
+        }
+        
+    </script>
+</body>
+</html>

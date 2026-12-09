@@ -81,7 +81,19 @@
         persons.push( person )  
 
         displayList()
+
+         // td click event
+       const tdList = document.querySelectorAll('td')
+       for(let td of tdList) {
+        td.addEventListener('click', function() {
+          console.log(td)
+        })
+       }
+
+
       })
+    
+     
     }
 
   </script>
